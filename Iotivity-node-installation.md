@@ -1,7 +1,6 @@
 
 
 1. IoTivity Installation
-
 $ sudo apt-get update
 $ sudo apt-get install nodejs
 $ sudo apt-get npm
