@@ -15,7 +15,6 @@ $ node -v
 V4.2.6
 
 
-
 2. iotivity download
 $ git clone https://github.com/otcshare/iotivity-node.git
 $ cd iotivity-node
